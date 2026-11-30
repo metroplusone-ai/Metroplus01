@@ -1,14 +1,9 @@
 {
-  "versionCode": 363,
-  "versionName": "2.0.3(55)",
-  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-55/MetroPlus-v2.0.3-55.apk",
+  "versionCode": 364,
+  "versionName": "2.0.3(56)",
+  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-56/MetroPlus-v2.0.3-56.apk",
   "notes": [
-    "# Update 55 — 6 cheezein",
-    "Morning Closing save karo to agle din ki Morning Opening wahi hogi — khaali ho ya bhari.",
-    "Update popup sirf Sign Up + Login ke baad aayega — pehle nahi.",
-    "Update popup sirf Update ya Later se band hoga — bahar tap, X, back se nahi.",
-    "Closing save kiye baghair WhatsApp dabao to 'Pehle closing likhein' aayega, khaali closing red hogi.",
-    "Nayi app wizard mein station, TOM, data aur operators Firebase se likhe hue aur fast aayenge.",
-    "TL ya RP ne aaj save kiya ho to doosre ke mobile par WhatsApp seedha bhej dega."
+    "# Update 56 — GPS video stamp time",
+    "GPS video ki stamp ka time ab video mein bhi har second badlega — recording shuru wale second par ruka nahi rahega."
   ]
 }
