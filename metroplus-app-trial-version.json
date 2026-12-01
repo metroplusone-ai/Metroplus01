@@ -1,9 +1,9 @@
 {
-  "versionCode": 364,
-  "versionName": "2.0.3(56)",
-  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-56/MetroPlus-v2.0.3-56.apk",
+  "versionCode": 365,
+  "versionName": "2.0.3(57)",
+  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-57/MetroPlus-v2.0.3-57.apk",
   "notes": [
-    "# Update 56 — GPS video stamp time",
-    "GPS video ki stamp ka time ab video mein bhi har second badlega — recording shuru wale second par ruka nahi rahega."
+    "# Update 57 — Update baar baar nahi aayega",
+    "Updater ab app ka asal version parhta hai — update karne ke baad wahi update dobara nahi aayega."
   ]
 }
