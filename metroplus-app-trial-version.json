@@ -1,11 +1,11 @@
 {
-  "versionCode": 368,
-  "versionName": "2.0.3(59)",
-  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-59/MetroPlus-v2.0.3-59.apk",
+  "versionCode": 369,
+  "versionName": "2.0.3(60)",
+  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-60/MetroPlus-v2.0.3-60.apk",
   "notes": [
-    "# Update 59 — Pehle se save hua Portal login khud online",
-    "Pehle se save hua Portal login ab update install hote hi khud online jayega — dobara Save dabane ki zaroorat nahi.",
-    "Jis station par save kiya tha, usi station par online jayega.",
+    "# Update 60 — Portal login history",
+    "Portal login badalne par purana login bhi save rahega — panel mein neeche history mein dikhega.",
+    "Sab se upar latest login, neeche purane — har ek ke saath date.",
     "Phone ka Portal waisa hi local login se khulega — online se nahi."
   ]
 }
