@@ -1,11 +1,10 @@
 {
-  "versionCode": 369,
-  "versionName": "2.0.3(60)",
-  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-60/MetroPlus-v2.0.3-60.apk",
+  "versionCode": 370,
+  "versionName": "2.0.3(61)",
+  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-61/MetroPlus-v2.0.3-61.apk",
   "notes": [
-    "# Update 60 — Portal login history",
-    "Portal login badalne par purana login bhi save rahega — panel mein neeche history mein dikhega.",
-    "Sab se upar latest login, neeche purane — har ek ke saath date.",
-    "Phone ka Portal waisa hi local login se khulega — online se nahi."
+    "# Update 61 — Leave Form Copy mein Overtime bhi",
+    "Leave Form ki history mein Copy dabao to us bande ki aaj ki Leave aur Overtime dono aayengi — alag Save par save hui hon to bhi.",
+    "Card waisa hi hai — sirf copy poori hogi."
   ]
 }
