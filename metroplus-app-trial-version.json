@@ -1,10 +1,10 @@
 {
-  "versionCode": 371,
-  "versionName": "2.0.3(62)",
-  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-62/MetroPlus-v2.0.3-62.apk",
+  "versionCode": 372,
+  "versionName": "2.0.3(63)",
+  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-63/MetroPlus-v2.0.3-63.apk",
   "notes": [
-    "# Update 62 — Leave history ek jaisi + Attendance Copy seedha",
-    "Staff Attendance: Leave ho to bhi Copy/WhatsApp seedha share karega — Leave Form page nahi khulega.",
-    "Leave Form history: ek bande ki Leave + Overtime ek hi card mein — jaisi upar note mein, waisi neeche history mein, Copy ke saath."
+    "# Update 63 — Leave Form: naam Generate tak rahega",
+    "Leave Form: shift ka button dabane par chuna hua naam/ID ab saaf nahi hoga — Generate dabane tak wahein rahega.",
+    "Overtime mein likha naam ab Overtime mein hi aayega — Leave mein nahi jayega."
   ]
 }
