@@ -1,10 +1,10 @@
 {
-  "versionCode": 375,
-  "versionName": "2.0.3(66)",
-  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-66/MetroPlus-v2.0.3-66.apk",
+  "versionCode": 376,
+  "versionName": "2.0.3(67)",
+  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-67/MetroPlus-v2.0.3-67.apk",
   "notes": [
-    "# Update 66 — Leave Form history: Staff Attendance jaisi",
-    "Leave Form history: har card par apni Copy + Delete — Staff Attendance wali Leave Detail jaisi.",
-    "Ek Copy dabao to us card ki Leave + Overtime dono ek saath copy ho jayen."
+    "# Update 67 — History page: Leave + Overtime ek hi row mein",
+    "History page: har din ke card mein Leave ek side, Overtime doosri side — ek hi row mein.",
+    "Leave aur Overtime ab upar-neeche alag-alag nahi dikhenge."
   ]
 }
