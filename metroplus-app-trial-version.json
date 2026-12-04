@@ -1,10 +1,10 @@
 {
-  "versionCode": 370,
-  "versionName": "2.0.3(61)",
-  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-61/MetroPlus-v2.0.3-61.apk",
+  "versionCode": 371,
+  "versionName": "2.0.3(62)",
+  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-62/MetroPlus-v2.0.3-62.apk",
   "notes": [
-    "# Update 61 — Leave Form Copy mein Overtime bhi",
-    "Leave Form ki history mein Copy dabao to us bande ki aaj ki Leave aur Overtime dono aayengi — alag Save par save hui hon to bhi.",
-    "Card waisa hi hai — sirf copy poori hogi."
+    "# Update 62 — Leave history ek jaisi + Attendance Copy seedha",
+    "Staff Attendance: Leave ho to bhi Copy/WhatsApp seedha share karega — Leave Form page nahi khulega.",
+    "Leave Form history: ek bande ki Leave + Overtime ek hi card mein — jaisi upar note mein, waisi neeche history mein, Copy ke saath."
   ]
 }
