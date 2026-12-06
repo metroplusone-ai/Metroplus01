@@ -1,10 +1,10 @@
 {
-  "versionCode": 376,
-  "versionName": "2.0.3(67)",
-  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-67/MetroPlus-v2.0.3-67.apk",
+  "versionCode": 377,
+  "versionName": "2.0.3(68)",
+  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-68/MetroPlus-v2.0.3-68.apk",
   "notes": [
-    "# Update 67 — History page: Leave + Overtime ek hi row mein",
-    "History page: har din ke card mein Leave ek side, Overtime doosri side — ek hi row mein.",
-    "Leave aur Overtime ab upar-neeche alag-alag nahi dikhenge."
+    "# Update 68 — GPS video share: Total Balance ki jagah Total Cash",
+    "GPS video share: amount ke upar ab 'Total Cash' likha aayega — raqam wahi, sirf lafz badla hai.",
+    "WhatsApp wale message mein bhi 'Total Cash: Rs ...' aayega."
   ]
 }
