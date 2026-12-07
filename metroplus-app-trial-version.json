@@ -1,11 +1,11 @@
 {
-  "versionCode": 379,
-  "versionName": "2.0.3(69)",
-  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-69/MetroPlus-v2.0.3-69.apk",
+  "versionCode": 380,
+  "versionName": "2.0.3(70)",
+  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-70/MetroPlus-v2.0.3-70.apk",
   "notes": [
-    "# Update 69 — Home hero card: lamba naam ab theek dikhega",
-    "Role badge (Operator/Premium) ab ek hi line mein aayega, kabhi do lines mein nahi tootega.",
-    "Lamba naam ab beech se nahi tootega — font khud chhota ho jayega aur naam max 2 lines mein aayega.",
-    "Chips (Shift/Date) ab naam se takrayenge nahi aur card ke neeche katengi nahi — card zaroorat par lamba ho jayega."
+    "# Update 70 — Home hero card: card utna hi, naam chhota hoga",
+    "Card ki height ab utni hi rahegi — lamba ya chhota nahi hoga.",
+    "Chips (Shift/Date) ab naam ke neeche hi rahengi, beech mein khaali jagah nahi.",
+    "Lamba naam: pehli line bari (30sp) rahegi, doosri line jitni lambi utni chhoti hogi."
   ]
 }
