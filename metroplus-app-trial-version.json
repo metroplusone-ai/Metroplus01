@@ -1,10 +1,11 @@
 {
-  "versionCode": 377,
-  "versionName": "2.0.3(68)",
-  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-68/MetroPlus-v2.0.3-68.apk",
+  "versionCode": 379,
+  "versionName": "2.0.3(69)",
+  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-69/MetroPlus-v2.0.3-69.apk",
   "notes": [
-    "# Update 68 — GPS video share: Total Balance ki jagah Total Cash",
-    "GPS video share: amount ke upar ab 'Total Cash' likha aayega — raqam wahi, sirf lafz badla hai.",
-    "WhatsApp wale message mein bhi 'Total Cash: Rs ...' aayega."
+    "# Update 69 — Home hero card: lamba naam ab theek dikhega",
+    "Role badge (Operator/Premium) ab ek hi line mein aayega, kabhi do lines mein nahi tootega.",
+    "Lamba naam ab beech se nahi tootega — font khud chhota ho jayega aur naam max 2 lines mein aayega.",
+    "Chips (Shift/Date) ab naam se takrayenge nahi aur card ke neeche katengi nahi — card zaroorat par lamba ho jayega."
   ]
 }
