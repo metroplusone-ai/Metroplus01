@@ -1,11 +1,11 @@
 {
-  "versionCode": 380,
-  "versionName": "2.0.3(70)",
-  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-70/MetroPlus-v2.0.3-70.apk",
+  "versionCode": 381,
+  "versionName": "2.0.3(71)",
+  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-71/MetroPlus-v2.0.3-71.apk",
   "notes": [
-    "# Update 70 — Home hero card: card utna hi, naam chhota hoga",
-    "Card ki height ab utni hi rahegi — lamba ya chhota nahi hoga.",
-    "Chips (Shift/Date) ab naam ke neeche hi rahengi, beech mein khaali jagah nahi.",
-    "Lamba naam: pehli line bari (30sp) rahegi, doosri line jitni lambi utni chhoti hogi."
+    "# Update 71 — GPS video: laal kinara + timer, flashlight khud on",
+    "Video record ho rahi ho to preview ke chaaron taraf laal kinara aayega aur upar wala timer bhi laal hoga — saaf pata chalega record chal rahi hai.",
+    "Video dabate hi flashlight khud on ho jayegi (upar Always On dikhega).",
+    "Upar se flashlight Off kar do to usi camera session mein dobara video par khud on nahi hogi — camera se bahar ja kar wapas aao to phir pehli video par on hogi."
   ]
 }
