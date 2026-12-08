@@ -1,11 +1,12 @@
 {
-  "versionCode": 381,
-  "versionName": "2.0.3(71)",
-  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-71/MetroPlus-v2.0.3-71.apk",
+  "versionCode": 382,
+  "versionName": "2.0.3(72)",
+  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-72/MetroPlus-v2.0.3-72.apk",
   "notes": [
-    "# Update 71 — GPS video: laal kinara + timer, flashlight khud on",
-    "Video record ho rahi ho to preview ke chaaron taraf laal kinara aayega aur upar wala timer bhi laal hoga — saaf pata chalega record chal rahi hai.",
-    "Video dabate hi flashlight khud on ho jayegi (upar Always On dikhega).",
-    "Upar se flashlight Off kar do to usi camera session mein dobara video par khud on nahi hogi — camera se bahar ja kar wapas aao to phir pehli video par on hogi."
+    "# Update 72 — Metro Open/Close status (MORE mein naya)",
+    "MORE (Extra Things) mein Metro Open aur Metro Close ke do button aaye hain.",
+    "Date auto aaj ki, Time auto abhi ka — dono change ho sakte hain; Time ke aage peeche -/+ button hain.",
+    "Station default Saddar se Pak Sec hai, dono picker se change ho sakte hain; Status text khud bhi likh sakte ho, ya All Station Open / All Station Close chip dabao.",
+    "Neeche WhatsApp aur Copy button — WhatsApp mein channel select karo to message uske box mein paste hoga, tabdeel karke send karo."
   ]
 }
