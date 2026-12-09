@@ -1,10 +1,11 @@
 {
-  "versionCode": 383,
-  "versionName": "2.0.3(73)",
-  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-73/MetroPlus-v2.0.3-73.apk",
+  "versionCode": 384,
+  "versionName": "2.0.3(74)",
+  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-74/MetroPlus-v2.0.3-74.apk",
   "notes": [
-    "# Update 73 — Metro Status: status likhne ki jagah bari",
-    "Metro Open/Close form mein Status likhne wala dabba ab 3 lines uncha hai — lamba status bhi aaram se likho.",
-    "Baaki sab waisa hi hai — GUI, date/time, station, chips, WhatsApp/Copy."
+    "# Update 74 — GPS video smooth + flashlight band + mute theek",
+    "Tez note ginte waqt video ab smooth banegi — bitrate barha di hai aur stamp har second video ko rokegi nahi.",
+    "Video rukte/save hote hi flashlight khud band ho jayegi; dobara video dabao to phir on ho jayegi.",
+    "Sound Mute wali video ab beech mein se nahi kategi — bara frame aaye to copy poori banegi. (WhatsApp mein mute ka auto flag nahi hota, is liye apni mute hi mazboot ki hai.)"
   ]
 }
