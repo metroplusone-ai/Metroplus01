@@ -1,11 +1,11 @@
 {
-  "versionCode": 384,
-  "versionName": "2.0.3(74)",
-  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-74/MetroPlus-v2.0.3-74.apk",
+  "versionCode": 385,
+  "versionName": "2.0.3(75)",
+  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-75/MetroPlus-v2.0.3-75.apk",
   "notes": [
-    "# Update 74 — GPS video smooth + flashlight band + mute theek",
-    "Tez note ginte waqt video ab smooth banegi — bitrate barha di hai aur stamp har second video ko rokegi nahi.",
-    "Video rukte/save hote hi flashlight khud band ho jayegi; dobara video dabao to phir on ho jayegi.",
-    "Sound Mute wali video ab beech mein se nahi kategi — bara frame aaye to copy poori banegi. (WhatsApp mein mute ka auto flag nahi hota, is liye apni mute hi mazboot ki hai.)"
+    "# Update 75 — GPS video sound icon + preview mute/text theek",
+    "Camera ke upar flashlight jaisa sound icon aa gaya — default band (cross wala speaker); dabao to on ho jayega (waves wala). Band ho to video mein sound record hi nahi hogi.",
+    "Preview mein Sound Mute ab video ki asal halat batayega — bina sound ke record hui ho to ON, sound ho to OFF; haath se badal bhi sakte ho.",
+    "Preview mein video Text ab default ON hai — send karte waqt band karke bhi bhej sakte ho."
   ]
 }
