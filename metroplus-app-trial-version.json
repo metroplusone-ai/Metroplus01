@@ -1,10 +1,10 @@
 {
-  "versionCode": 387,
-  "versionName": "2.0.3(77)",
-  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-77/MetroPlus-v2.0.3-77.apk",
+  "versionCode": 388,
+  "versionName": "2.0.3(78)",
+  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-78/MetroPlus-v2.0.3-78.apk",
   "notes": [
-    "# Update 77 — GPS stamp card ka size fix",
-    "GPS camera ke kaale stamp card ka size ab fix hai — lambi location ya station ka naam aaye to card poori screen par nahi phailega.",
-    "Shehar wali line se neeche ka font location ki lambai ke hisaab se khud thoda chhota ho kar card ke andar fit ho jayega. Photo aur video dono par yehi hoga."
+    "# Update 78 — Landscape mein bhi stamp card utna hi",
+    "GPS stamp ka kaala card landscape mein bhi utne hi size ka aayega jitna portrait mein — poori screen par phaila hua nahi, darmiyan mein rahega.",
+    "Card ka size fix hai aur neeche wala font location ki lambai par khud fit hota hai — photo aur video dono par."
   ]
 }
