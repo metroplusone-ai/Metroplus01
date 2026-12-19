@@ -1,10 +1,1 @@
-{
-  "versionCode": 392,
-  "versionName": "2.0.3(82)",
-  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-82/MetroPlus-v2.0.3-82.apk",
-  "notes": [
-    "# Update 82 — Stamp font jagah ke hisaab se + hang fix",
-    "GPS stamp ka font ab jagah ke hisaab se hoga: aage khaali jagah ho to font bara ho kar jagah bharega, location lambi ho to font usi hisaab se fit ho jayega. Islamabad wali line phir bari bold — GPS Map Camera jaisa look, fake nahi lagega.",
-    "Hang fix: video banate waqt ruk-ruk ke chalna, photo lete waqt aur app khulte waqt ka hang — teeno jagah ka bojh background par kar diya hai, app halki chalegi."
-  ]
-}
+{"versionCode":396,"versionName":"2.0.3(86)","apkUrl":"https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-86/MetroPlus-v2.0.3-86.apk","notes":"# Update 86 — Stamp blink khatam, halka gol corner\nGPS stamp ki blink khatam kar di hai — ab stamp bilkul set rahegi, har second uchhlegi nahi.\nStamp aur naqshe ke corner halke se gol kar diye hain. Baaki sab waisa hi hai."}
