@@ -1,10 +1,10 @@
 {
-  "versionCode": 390,
-  "versionName": "2.0.3(80)",
-  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-80/MetroPlus-v2.0.3-80.apk",
+  "versionCode": 391,
+  "versionName": "2.0.3(81)",
+  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-81/MetroPlus-v2.0.3-81.apk",
   "notes": [
-    "# Update 80 — Pakistan shehar wali line ke saath",
-    "GPS stamp mein Pakistan ab Islamabad wali line ke aage usi line mein aayega — jagah na ho to neeche aa jayega. Is se bari location ko do lines ki jagah mil jayegi.",
-    "Baaki sab waisa hi hai — lambi location do lines mein, refresh icon upar sound ke saath."
+    "# Update 81 — Naqsha card ke andar fit",
+    "GPS stamp mein naqsha (map) ab thoda chhota hoga — chaaron taraf kaala card nazar aayega, naqsha andar sahi fit lagega. Kaala card utna hi rahega.",
+    "Islamabad wali line ke baad thoda faasla hoga, phir agli line shuru hogi — look zyada saaf aur elegant."
   ]
 }
