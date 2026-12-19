@@ -1,10 +1,10 @@
 {
-  "versionCode": 389,
-  "versionName": "2.0.3(79)",
-  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-79/MetroPlus-v2.0.3-79.apk",
+  "versionCode": 390,
+  "versionName": "2.0.3(80)",
+  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-80/MetroPlus-v2.0.3-80.apk",
   "notes": [
-    "# Update 79 — Lambi location 2 lines mein + refresh icon",
-    "GPS stamp mein lambi location ab font chhota karke ek line mein nahi ghusegi — do lines mein bant jayegi, font waisa hi rahega. Islamabad wali line aur Pakistan wali line ab ek hi size mein hain.",
-    "Camera ke upar sound icon ke saath refresh ka icon aa gaya hai — dabao to location foran refresh ho jayegi."
+    "# Update 80 — Pakistan shehar wali line ke saath",
+    "GPS stamp mein Pakistan ab Islamabad wali line ke aage usi line mein aayega — jagah na ho to neeche aa jayega. Is se bari location ko do lines ki jagah mil jayegi.",
+    "Baaki sab waisa hi hai — lambi location do lines mein, refresh icon upar sound ke saath."
   ]
 }
