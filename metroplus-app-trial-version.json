@@ -1,10 +1,10 @@
 {
-  "versionCode": 388,
-  "versionName": "2.0.3(78)",
-  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-78/MetroPlus-v2.0.3-78.apk",
+  "versionCode": 389,
+  "versionName": "2.0.3(79)",
+  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-79/MetroPlus-v2.0.3-79.apk",
   "notes": [
-    "# Update 78 — Landscape mein bhi stamp card utna hi",
-    "GPS stamp ka kaala card landscape mein bhi utne hi size ka aayega jitna portrait mein — poori screen par phaila hua nahi, darmiyan mein rahega.",
-    "Card ka size fix hai aur neeche wala font location ki lambai par khud fit hota hai — photo aur video dono par."
+    "# Update 79 — Lambi location 2 lines mein + refresh icon",
+    "GPS stamp mein lambi location ab font chhota karke ek line mein nahi ghusegi — do lines mein bant jayegi, font waisa hi rahega. Islamabad wali line aur Pakistan wali line ab ek hi size mein hain.",
+    "Camera ke upar sound icon ke saath refresh ka icon aa gaya hai — dabao to location foran refresh ho jayegi."
   ]
 }
