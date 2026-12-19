@@ -1,10 +1,10 @@
 {
-  "versionCode": 391,
-  "versionName": "2.0.3(81)",
-  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-81/MetroPlus-v2.0.3-81.apk",
+  "versionCode": 392,
+  "versionName": "2.0.3(82)",
+  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-82/MetroPlus-v2.0.3-82.apk",
   "notes": [
-    "# Update 81 — Naqsha card ke andar fit",
-    "GPS stamp mein naqsha (map) ab thoda chhota hoga — chaaron taraf kaala card nazar aayega, naqsha andar sahi fit lagega. Kaala card utna hi rahega.",
-    "Islamabad wali line ke baad thoda faasla hoga, phir agli line shuru hogi — look zyada saaf aur elegant."
+    "# Update 82 — Stamp font jagah ke hisaab se + hang fix",
+    "GPS stamp ka font ab jagah ke hisaab se hoga: aage khaali jagah ho to font bara ho kar jagah bharega, location lambi ho to font usi hisaab se fit ho jayega. Islamabad wali line phir bari bold — GPS Map Camera jaisa look, fake nahi lagega.",
+    "Hang fix: video banate waqt ruk-ruk ke chalna, photo lete waqt aur app khulte waqt ka hang — teeno jagah ka bojh background par kar diya hai, app halki chalegi."
   ]
 }
