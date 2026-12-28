@@ -1,14 +1,14 @@
 {
-  "versionCode": 397,
-  "versionName": "2.0.3(87)",
-  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-87-main/MetroPlus-v2.0.3-87-main.apk",
+  "versionCode": 418,
+  "versionName": "2.0.3(108)",
+  "apkUrl": "https://github.com/metroplusone-ai/Metroplus01/releases/download/v2.0.3-108-main/MetroPlus-v2.0.3-108-main.apk",
   "notes": [
-    "# Update 87 — GPS stamp behtar",
-    "GPS stamp ka kaala card ab fix size ka hai — lambi location par card phailta nahi, portrait aur landscape dono mein ek jaisa size.",
-    "Shehar aur Pakistan ek hi line mein aate hain (jhanda hamesha Pakistan ke saath), font jagah ke hisaab se khud set hota hai, aur lambi location do satar mein saaf parhti hai.",
-    "Naqsha card ke andar theek fit hai — chaaron taraf barabar kaala faasla, halka gol corner, aur live stamp bilkul saved photo jaisi dikhti hai. Stamp ka blink bhi khatam ho gaya hai.",
-    "Portrait photo mein stamp bottom se thoda oopar hogi; landscape waisa hi hai.",
-    "Camera ke upar refresh icon aa gaya hai — dabao to location foran refresh ho jayegi.",
-    "Photo, video aur app khulne par hang kam ho gaya hai — camera zyada smooth chalega."
+    "# Update 108 — GPS Camera aur Leave Form behtar",
+    "GPS Camera ka naya grey aur peela design aa gaya hai, settings ka icon bhi saaf wala hai.",
+    "Photo se Video par jaane se screen blank nahi hoti, aur video mein stamp pehle frame se aati hai.",
+    "Video banate hue camera pehle se smooth chalega, hang kam hoga.",
+    "Stamp camera khulte hi poore size mein aati hai, map ke andar Esri chhota sa likha aata hai.",
+    "Leave Form mein operator station aur shift ke hisaab se aate hain, form khaali shuru hota hai.",
+    "Save ki hui Leave sirf usi station aur shift mein dikhti hai jahan banayi thi, aur tick ki hui Leave attendance ke neeche saath jati hai."
   ]
 }
